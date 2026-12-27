@@ -1,0 +1,72 @@
+{
+ "geode": "6.2.0",
+ "gd": {
+  "win": "2.2091"
+ },
+ "id": "me.chroma-outline",
+ "name": "Chroma Outline",
+ "version": "v1.0.0",
+ "developer": "me",
+ "description": "Gradient icon outlines",
+ "resources": {
+  "sprites": [
+   "resources/*.png"
+  ]
+ },
+ "settings": {
+  "enabled": {
+   "type": "bool",
+   "name": "Enable Chroma",
+   "default": false
+  },
+  "white": {
+   "type": "bool",
+   "name": "White main + secondary",
+   "default": true
+  },
+  "count": {
+   "type": "int",
+   "name": "Number of colours",
+   "default": 2,
+   "min": 1,
+   "max": 4
+  },
+  "colour1": {
+   "type": "color",
+   "name": "Colour 1",
+   "default": "#c86dec"
+  },
+  "colour2": {
+   "type": "color",
+   "name": "Colour 2",
+   "default": "#5ce0ee"
+  },
+  "colour3": {
+   "type": "color",
+   "name": "Colour 3",
+   "default": "#7dff8a"
+  },
+  "colour4": {
+   "type": "color",
+   "name": "Colour 4",
+   "default": "#ff7d7d"
+  },
+  "style": {
+   "type": "string",
+   "name": "Style",
+   "default": "Smooth",
+   "one-of": [
+    "Smooth",
+    "Diagonal stripes",
+    "Corners"
+   ]
+  },
+  "angle": {
+   "type": "int",
+   "name": "Angle",
+   "default": 45,
+   "min": 0,
+   "max": 360
+  }
+ }
+}
